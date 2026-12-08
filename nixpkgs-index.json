@@ -2,11 +2,11 @@
   "pkgs": {
     "python": {
       "3.14.10": {
-        "nixpkgs_commit": "074ace4aabe33675896b6f03bc30be51e85a132a",
-        "commit_timestamp": "2026-11-07T16:17:47+00:00",
+        "nixpkgs_commit": "cf166945e70ced52a1accf64fd27e6fb238273e0",
+        "commit_timestamp": "2026-12-02T13:17:31+00:00",
         "store_paths": {
-          "x86_64-linux": "/nix/store/bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10",
-          "aarch64-darwin": "/nix/store/3j0hvszcqcb2vwm5dz0xxfb06cx49k86-python3-3.14.10"
+          "x86_64-linux": "/nix/store/b27pfnr0b9d0xqjfasrh6nr0lwpfp4zl-python3-3.14.10",
+          "aarch64-darwin": "/nix/store/8300vahrrhky5gal8kxgxgaqjc1rwwpv-python3-3.14.10"
         }
       },
       "3.14.8": {
@@ -74,11 +74,11 @@
         }
       },
       "3.13.18": {
-        "nixpkgs_commit": "074ace4aabe33675896b6f03bc30be51e85a132a",
-        "commit_timestamp": "2026-11-07T16:17:47+00:00",
+        "nixpkgs_commit": "cf166945e70ced52a1accf64fd27e6fb238273e0",
+        "commit_timestamp": "2026-12-02T13:17:31+00:00",
         "store_paths": {
-          "x86_64-linux": "/nix/store/rm0rvb03awsc448vj2sifkynqjpz158x-python3-3.13.18",
-          "aarch64-darwin": "/nix/store/h6hvazn2xcwak078z715jclval02d3dl-python3-3.13.18"
+          "x86_64-linux": "/nix/store/mfgf8il6inzz4fk90aq1zjha52mn0mjl-python3-3.13.18",
+          "aarch64-darwin": "/nix/store/x99c954xqhv71l56f8rj3ygqwsxnsyl0-python3-3.13.18"
         }
       },
       "3.13.16": {
@@ -202,11 +202,11 @@
         }
       },
       "3.12.16": {
-        "nixpkgs_commit": "074ace4aabe33675896b6f03bc30be51e85a132a",
-        "commit_timestamp": "2026-11-07T16:17:47+00:00",
+        "nixpkgs_commit": "cf166945e70ced52a1accf64fd27e6fb238273e0",
+        "commit_timestamp": "2026-12-02T13:17:31+00:00",
         "store_paths": {
-          "x86_64-linux": "/nix/store/xf5jfhwj73m03sxxzqswzyv9xb8yjdl3-python3-3.12.16",
-          "aarch64-darwin": "/nix/store/zwkn19l2icrh1wmxqndswzvwsw72c53s-python3-3.12.16"
+          "x86_64-linux": "/nix/store/p1wbfmn34mww6vad5wghzjbay5msflv1-python3-3.12.16",
+          "aarch64-darwin": "/nix/store/wyw76d3pdv3gg1v9bv3fwzcfa1yq8yxy-python3-3.12.16"
         }
       },
       "3.12.15": {
@@ -282,11 +282,11 @@
         }
       },
       "3.11.18": {
-        "nixpkgs_commit": "074ace4aabe33675896b6f03bc30be51e85a132a",
-        "commit_timestamp": "2026-11-07T16:17:47+00:00",
+        "nixpkgs_commit": "cf166945e70ced52a1accf64fd27e6fb238273e0",
+        "commit_timestamp": "2026-12-02T13:17:31+00:00",
         "store_paths": {
-          "x86_64-linux": "/nix/store/p7r9fcn9aac2ipqjx5mcy16k4pr75697-python3-3.11.18",
-          "aarch64-darwin": "/nix/store/27pblv30b95isdbp6ck1f8z9an3ys3v3-python3-3.11.18"
+          "x86_64-linux": "/nix/store/876chw2yzp5m5ihz68x6qiqjm7gv3i3p-python3-3.11.18",
+          "aarch64-darwin": "/nix/store/wf4al1sgrwh6b70liywxsc7rqv7cr9rf-python3-3.11.18"
         }
       },
       "3.11.17": {
@@ -379,6 +379,14 @@
       }
     },
     "ruby": {
+      "4.0.10": {
+        "nixpkgs_commit": "cf166945e70ced52a1accf64fd27e6fb238273e0",
+        "commit_timestamp": "2026-12-02T13:17:31+00:00",
+        "store_paths": {
+          "x86_64-linux": "/nix/store/lnirz0m0vw04ywy6ys5a1y5i5jsspq7n-ruby-4.0.10",
+          "aarch64-darwin": "/nix/store/6lh3yrmzvm7sy0da473k88ywrkgwh0v5-ruby-4.0.10"
+        }
+      },
       "4.0.9": {
         "nixpkgs_commit": "074ace4aabe33675896b6f03bc30be51e85a132a",
         "commit_timestamp": "2026-11-07T16:17:47+00:00",
@@ -409,6 +417,14 @@
         "store_paths": {
           "x86_64-linux": "/nix/store/ddh8623y4wys91y2b96a60fgi7yhp7l1-ruby-4.0.5",
           "aarch64-darwin": "/nix/store/2d0rvd08vfwja74fywld2nhw374dp7qi-ruby-4.0.5"
+        }
+      },
+      "3.4.13": {
+        "nixpkgs_commit": "cf166945e70ced52a1accf64fd27e6fb238273e0",
+        "commit_timestamp": "2026-12-02T13:17:31+00:00",
+        "store_paths": {
+          "x86_64-linux": "/nix/store/6s7b1qc06dp68hr717qx46vbbxbcsc4y-ruby-3.4.13",
+          "aarch64-darwin": "/nix/store/cxc3w06s0rqby3645xhmw1arx58mdmhl-ruby-3.4.13"
         }
       },
       "3.4.12": {
